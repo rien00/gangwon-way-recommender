@@ -68,7 +68,7 @@
 256차원으로 줄이면 메모리는 **66.7%** 줄지만 최종 점수가 **27.9%** 떨어져서 768차원을 유지했습니다.
 
 <div align="center">
-<img src="images/dim_768_vs_256.png" width="720" />
+<img src="images/dim_compare_768_vs_256.png" width="720" />
 </div>
 
 <br>
