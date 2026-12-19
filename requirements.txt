@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+xgboost
+sentence-transformers
+flask
+flask-cors
+matplotlib
+openpyxl
+jupyter
